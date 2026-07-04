@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Student Feedback System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Student Feedback System</h1>
+
+<form id="feedbackForm">
+
+<input type="text" id="name" placeholder="Student Name" required>
+
+<input type="text" id="rollNo" placeholder="Roll Number" required>
+
+<input type="text" id="department" placeholder="Department" required>
+
+<input type="text" id="subject" placeholder="Subject" required>
+
+<select id="rating">
+<option value="5">⭐⭐⭐⭐⭐</option>
+<option value="4">⭐⭐⭐⭐</option>
+<option value="3">⭐⭐⭐</option>
+<option value="2">⭐⭐</option>
+<option value="1">⭐</option>
+</select>
+
+<textarea
+id="feedback"
+placeholder="Write your Feedback..."
+required></textarea>
+
+<button type="submit">
+Submit Feedback
+</button>
+
+</form>
+
+<h2>Feedback List</h2>
+
+<div id="feedbackList"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
